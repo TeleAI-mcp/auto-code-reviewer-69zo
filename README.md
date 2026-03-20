@@ -1,2 +1,3 @@
-# auto-code-reviewer-69zo
-Automated issue comment bot repository
+# Auto Code Reviewer 69Zo
+
+Automated issue comment bot repository.
